@@ -17,7 +17,7 @@ int main() {
   printf("cx: %f\n", cx);
 
   float _cxs = 3.1;
-  float cxs = GEN((float)(_cxs)); // Should be 12.4
+  float cxs = GEN((_cxs)); // Should be 12.4
   printf("cxs: %f\n", cxs);
 
   struct foo f = {"test"};
